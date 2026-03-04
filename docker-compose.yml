@@ -1,11 +1,12 @@
 services:
   localstack:
     container_name: "localstack-testing"
-    image: localstack/localstack-pro:stable
+    image: localstack/localstack-pro:4.14.0
     network_mode: bridge
     ports:
       - "4566:4566"
       - "4510-4559:4510-4559"
+      - "443:443"
       - "127.0.0.1:53:53"
       - "127.0.0.1:53:53/udp"
       - "4571:4571"
